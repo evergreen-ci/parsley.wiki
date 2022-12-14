@@ -2,9 +2,9 @@ Parsley is the successor to Lobster, Evergreen’s log viewer.  Parsley borrows 
 
 
 * [Interface](1.-Interface)
-* [Searching and filtering](https://github.com/evergreen-ci/parsley/wiki/2.-Searching-and-filtering)
-* [Bookmarking and sharing](https://github.com/evergreen-ci/parsley/wiki/3.-Highlighting,-Bookmarking-and-sharing)
-* [Navigating to other pages](https://github.com/evergreen-ci/parsley/wiki/4.-Navigating-to-other-pages.)
-* [Keyboard Shortcuts](https://github.com/evergreen-ci/parsley/wiki/5.-Keyboard-Shortcuts)
-* [Local Logs](https://github.com/evergreen-ci/parsley/wiki/6.-Local-Logs)
+* [Searching and filtering](2.-Searching-and-filtering)
+* [Bookmarking and sharing](3.-Highlighting,-Bookmarking-and-sharing)
+* [Navigating to other pages](4.-Navigating-to-other-pages.)
+* [Keyboard Shortcuts](5.-Keyboard-Shortcuts)
+* [Local Logs](6.-Local-Logs)
 
