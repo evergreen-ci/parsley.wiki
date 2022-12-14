@@ -1,6 +1,6 @@
 ##  [Home](https://github.com/evergreen-ci/parsley/wiki)
 
-##  [Interface](https://github.com/evergreen-ci/parsley/wiki/1.-Interface)
+##  [Interface](Interface)
 
 ##  [Searching and filtering](https://github.com/evergreen-ci/parsley/wiki/2.-Searching-and-filtering)
 
