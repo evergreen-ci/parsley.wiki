@@ -1,13 +1,13 @@
 ##  [Home](https://github.com/evergreen-ci/parsley/wiki)
 
-##  [Interface](Interface)
+##  [Interface](https://github.com/evergreen-ci/parsley/wiki/Interface)
 
-##  [Searching and filtering](https://github.com/evergreen-ci/parsley/wiki/2.-Searching-and-filtering)
+##  [Searching and filtering](https://github.com/evergreen-ci/parsley/wiki/Searching-and-filtering)
 
-##  [Bookmarking and sharing](https://github.com/evergreen-ci/parsley/wiki/3.-Highlighting,-Bookmarking-and-sharing)
+##  [Bookmarking and sharing](https://github.com/evergreen-ci/parsley/wiki/Highlighting,-Bookmarking-and-sharing)
 
-##  [Navigating to other pages](https://github.com/evergreen-ci/parsley/wiki/4.-Navigating-to-other-pages.)
+##  [Navigating to other pages](https://github.com/evergreen-ci/parsley/wiki/Navigating-to-other-pages.)
 
-##  [Keyboard Shortcuts](https://github.com/evergreen-ci/parsley/wiki/5.-Keyboard-Shortcuts)
+##  [Keyboard Shortcuts](https://github.com/evergreen-ci/parsley/wiki/Keyboard-Shortcuts)
 
-##  [Local Logs](https://github.com/evergreen-ci/parsley/wiki/6.-Local-Logs)
+##  [Local Logs](https://github.com/evergreen-ci/parsley/wiki/Local-Logs)
