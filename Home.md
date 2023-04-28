@@ -1,1 +1,1 @@
-Moved to [docs/](https://github.com/evergreen-ci/parsley/blob/main/docs/Home.md) directory.
+The docs have moved [here](https://docs.devprod.prod.corp.mongodb.com/parsley/Home).
